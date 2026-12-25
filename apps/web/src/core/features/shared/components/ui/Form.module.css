@@ -1,0 +1,25 @@
+.choice,
+.formActions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.form,
+.fields {
+  display: grid;
+  gap: 16px;
+}
+.fields {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.choice :is(input, label) {
+  cursor: pointer;
+}
+.formActions {
+  margin-block-start: 8px;
+}
+@media (max-width: 400px) {
+  .fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

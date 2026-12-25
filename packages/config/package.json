@@ -1,0 +1,17 @@
+{
+  "name": "@taskflow/config",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    "./tsconfig.base.json": "./tsconfig.base.json",
+    "./eslint": "./eslint.mjs"
+  },
+  "dependencies": {
+    "eslint-config-next": "16.5.1"
+  },
+  "peerDependencies": {
+    "eslint": "^10",
+    "typescript": "^5"
+  }
+}

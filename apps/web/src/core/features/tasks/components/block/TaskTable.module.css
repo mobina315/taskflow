@@ -1,0 +1,58 @@
+.table {
+  --row-padding: var(--task-row-padding, 12px);
+}
+.table [data-title] {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  min-width: 8rem;
+}
+.open {
+  display: block;
+  padding: 0;
+  border: none;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-weight: 600;
+  text-align: start;
+  cursor: pointer;
+}
+
+.open:hover > :first-child {
+  text-decoration: underline;
+}
+
+.id {
+  display: block;
+  margin-block-start: 4px;
+  color: var(--color-secondary-text);
+  font-size: 0.75rem;
+  font-weight: 400;
+  text-align: end;
+}
+
+.person {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.avatar {
+  display: grid;
+  place-items: center;
+  width: 1.75rem;
+  aspect-ratio: 1;
+  background: color-mix(
+    in srgb,
+    var(--color-info-soft) 90%,
+    var(--color-accent)
+  );
+  color: var(--color-brand);
+  border-radius: 50%;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.progress {
+  width: 5rem;
+}

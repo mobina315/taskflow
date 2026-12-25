@@ -1,0 +1,27 @@
+.app {
+  display: grid;
+  grid-template-columns: 248px minmax(0, 1fr);
+  align-items: start;
+  min-height: 100dvh;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.app[data-compact="true"] {
+  --task-row-padding: 4px;
+}
+.main {
+  min-width: 0;
+  padding: 32px clamp(16px, 3vw, 48px);
+}
+@media (max-width: 800px) {
+  .app {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+  }
+  .main {
+    padding: 24px 16px;
+  }
+}

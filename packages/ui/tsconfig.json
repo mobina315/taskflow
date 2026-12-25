@@ -1,0 +1,9 @@
+{
+  "extends": "@taskflow/config/tsconfig.base.json",
+  "compilerOptions": {
+    "types": ["vite/client", "node"],
+    "target": "ES2022",
+    "lib": ["dom", "dom.iterable", "es2022"]
+  },
+  "include": ["src", ".storybook", "vitest.config.ts"]
+}

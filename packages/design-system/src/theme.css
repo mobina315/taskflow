@@ -1,0 +1,60 @@
+@theme static {
+  --font-sans: Vazirmatn, Tahoma, sans-serif;
+  --color-brand: #003049;
+  --color-brand-hover: #06415d;
+  --color-accent: #669bbc;
+  --color-danger: #c1121f;
+  --color-danger-strong: #780000;
+  --color-cream: #fdf0d5;
+  --color-bg: #f7f9fa;
+  --color-surface: #fff;
+  --color-surface-soft: #f2f6f8;
+  --color-text: #172b36;
+  --color-muted: #647681;
+  --color-border: #dce4e9;
+  --color-success: #247a52;
+  --color-warning: #a76500;
+  --color-info-soft: #e7f0f5;
+  --color-success-soft: #e7f4ed;
+  --color-warning-soft: #fff3d9;
+  --color-danger-soft: #fcebed;
+  --color-selected-border: #b8cedb;
+  --color-on-brand: var(--color-surface);
+  --color-interactive: var(--color-brand);
+  --color-hover: var(--color-brand-hover);
+  --color-selected: var(--color-info-soft);
+  --color-disabled: var(--color-surface-soft);
+  --color-focus: #27678e;
+  --color-secondary-text: #536772;
+  --color-warning-text: #895100;
+  --color-track: #e9eef1;
+  --color-scrim: rgb(0 30 46 / 38%);
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --shadow-card: 0 6px 24px rgb(0 48 73 / 6%);
+  --shadow-floating: 0 12px 36px rgb(0 48 73 / 15%);
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+}
+
+@layer base {
+  :where(button, input, textarea, select) {
+    font: inherit;
+  }
+  :where(button, select, input[type="checkbox"]):not(:disabled) {
+    cursor: pointer;
+  }
+  :where(button, input, textarea, select):disabled {
+    cursor: not-allowed;
+  }
+  :where(button, a, input, textarea, select, [tabindex]):focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 3px;
+  }
+}

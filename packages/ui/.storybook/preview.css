@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@import "@taskflow/design-system/theme.css";
+@source '../src';
+.tf-example {
+  color: var(--color-text);
+  font: 400 var(--text-sm)/1.7 var(--font-sans);
+}

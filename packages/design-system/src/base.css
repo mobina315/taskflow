@@ -1,0 +1,6 @@
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font: 400 var(--text-sm)/1.7 var(--font-sans);
+}

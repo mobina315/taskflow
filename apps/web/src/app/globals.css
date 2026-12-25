@@ -1,0 +1,4 @@
+@import "tailwindcss";
+@import "@taskflow/design-system/theme.css";
+@import "@taskflow/design-system/base.css";
+@source '../../../../packages/ui/src/components';
