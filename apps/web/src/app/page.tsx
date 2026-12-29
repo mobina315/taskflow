@@ -1,5 +1,5 @@
-import { Dashboard } from "@/core/features/dashboard";
+import { LandingPage } from "@/core/features/landing";
 
 export default function Home() {
-  return <Dashboard />;
+  return <LandingPage />;
 }

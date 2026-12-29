@@ -4,8 +4,9 @@ import type { ReactNode } from "react";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "TaskFlow — داشبورد",
-  description: "مدیریت پروژه‌ها و وظایف تیم",
+  title: "TaskFlow — مدیریت پروژه و وظایف تیم",
+  description:
+    "TaskFlow پروژه‌ها، وظایف و همکاری روزمره تیم شما را در یک فضای مشترک جمع می‌کند.",
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {

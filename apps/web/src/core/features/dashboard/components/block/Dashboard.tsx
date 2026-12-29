@@ -1,6 +1,7 @@
 "use client";
 
 import { lazy, Suspense } from "react";
+import { useRouter } from "next/navigation";
 import { Plus } from "lucide-react";
 import {
   Button,
@@ -12,6 +13,7 @@ import {
   Spinner,
 } from "@taskflow/ui";
 import { WorkspaceLayout } from "@/core/layouts/WorkspaceLayout";
+import { authService } from "@/core/features/auth/services/authService";
 import { ProjectList } from "@/core/features/projects/components/block/ProjectList";
 import { MemberList } from "@/core/features/teams/components/block/MemberList";
 import { TaskCalendar } from "@/core/features/tasks/components/block/TaskCalendar";
@@ -32,6 +34,7 @@ const ProjectEditor = lazy(
 );
 
 export function Dashboard() {
+  const router = useRouter();
   const {
     team,
     tasks,
@@ -161,6 +164,14 @@ export function Dashboard() {
             items={[
               { label: "وظایف من", onSelect: () => navigate("mine") },
               { label: "تنظیمات", onSelect: () => navigate("settings") },
+              {
+                label: "خروج از حساب",
+                onSelect: () => {
+                  void authService
+                    .logout()
+                    .then(() => router.replace("/login"));
+                },
+              },
             ]}
           />
         }
